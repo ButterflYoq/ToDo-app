@@ -34,7 +34,7 @@ src/
 │    └── task.ts
 ├── App.css
 │
-├── App.tsx                   ## Main application entry point
+├── App.tsx                   # Main application entry point
 │
 └── main.tsx
 ```
@@ -59,7 +59,7 @@ npm run build
 
 ---
 
-##🔍 Code Example
+## 🔍 Code Example
 
 ### Header
  ```tsx
